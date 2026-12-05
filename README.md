@@ -1,5 +1,9 @@
 # Cálculo da Média dos Atletas
 
+> **Categoria:** Estudos e exercícios  
+> **Área:** lógica de programação e JavaScript  
+> **Tipo:** implementação executável.
+
 Projeto de estudo em JavaScript para calcular a média válida de atletas. O algoritmo ordena as notas, descarta a menor e a maior e calcula a média das notas restantes.
 
 ## Arquivos
