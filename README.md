@@ -1,22 +1,45 @@
 # Cálculo da Média dos Atletas
 
-> **Categoria:** Estudos e exercícios  
-> **Área:** lógica de programação e JavaScript  
-> **Tipo:** implementação executável.
+**Categoria:** Projeto acadêmico e exercício de lógica  
+**Área:** JavaScript
 
-Projeto de estudo em JavaScript para calcular a média válida de atletas. O algoritmo ordena as notas, descarta a menor e a maior e calcula a média das notas restantes.
+Implementação em JavaScript de um algoritmo para calcular a média válida das notas de atletas, desconsiderando a menor e a maior pontuação antes de calcular o resultado.
+
+## Objetivo
+
+Praticar manipulação de arrays, ordenação, seleção de elementos, funções e cálculo com dados numéricos.
 
 ## Arquivos
-- `notas-atletas.js` — implementação com processamento e exibição dos resultados.
-- `calculo-media-atletas-v2` — versão refatorada com funções menores e documentação.
 
-## Como executar
-1. Instale o Node.js ou abra o console do navegador.
-2. Execute `node notas-atletas.js` no terminal.
-3. Confira os resultados impressos no console.
+- `notas-atletas.js` — implementação executável.
+- `calculo-media-atletas-v2` — versão alternativa/refatorada do exercício.
 
-## Conceitos praticados
-Arrays, `sort()`, `slice()`, `reduce()`, funções, template strings e boas práticas de organização.
+## Lógica geral
+
+1. Receber as notas dos atletas.
+2. Organizar as notas em ordem crescente.
+3. Desconsiderar a menor e a maior pontuação.
+4. Calcular a média das notas restantes.
+5. Apresentar o resultado.
+
+## Tecnologias e conceitos
+
+JavaScript, arrays, `sort()`, `slice()`, `reduce()`, funções e template strings.
+
+## Executar
+
+Com Node.js instalado:
+
+```bash
+node notas-atletas.js
+```
+
+Também é possível adaptar o código para execução no console do navegador, conforme o conteúdo do arquivo.
+
+## Repositório relacionado
+
+O repositório [notas-atletas](https://github.com/contactstiago01-source/notas-atletas) registra a documentação e a evolução do exercício. Este repositório contém a implementação executável.
 
 ---
-Projeto de estudo — Tiago Caetano Melo.
+
+Projeto acadêmico de **Tiago Caetano Melo**.
